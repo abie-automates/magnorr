@@ -8,6 +8,9 @@
 <meta property="og:title" content="Get 1 free animated ad for your brand" />
 <meta property="og:description" content="One animated ad for your best-seller, free. For D2C brands spending Rs 1 lakh+ a month on ads." />
 <link rel="icon" href="data:," />
+<link rel="preconnect" href="https://tally.so" crossorigin />
+<link rel="dns-prefetch" href="https://tally.so" />
+<link rel="preload" as="script" href="https://tally.so/widgets/embed.js" />
 <link rel="stylesheet" href="assets/fonts.css" />
 <link rel="stylesheet" href="assets/offers.css" />
 <link rel="stylesheet" href="assets/light.css" />
@@ -39,7 +42,7 @@
 <div class="strip"><div class="phone"><video src="assets/ref-skeleton.mp4" poster="assets/ref-skeleton.jpg" preload="metadata" autoplay muted loop playsinline></video></div><div class="phone"><video src="assets/ref-drdog-blue.mp4" poster="assets/ref-drdog-blue.jpg" preload="metadata" autoplay muted loop playsinline></video></div><div class="phone"><video src="assets/ref-comic.mp4" poster="assets/ref-comic.jpg" preload="metadata" autoplay muted loop playsinline></video></div></div>
 <p class="refnote">Clips: style references from leading brands' ads.</p>
 <ul class="trust rv"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>₹0, no card</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Yours to keep</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A handful of brands a month</li></ul>
-<p class="byline rv"><i>A</i><span><b>Abhishek, founder of MAGNOR</b><br>D2C founder. Built and exited a brand before making ads for others.</span></p>
+<p class="byline rv"><i>A</i><span><b>Abie, founder of MAGNOR</b><br>D2C founder. Built and exited a brand before making ads for others.</span></p>
 </div>
 </section>
 
@@ -58,8 +61,8 @@
 <!-- PHOTOS: add <div class="pics rv"><div class="slot main"><img src="assets/founder-1.jpg" alt=""></div>...</div> here and remove "nopic" -->
 <div>
 <p class="q rv">Meet the entrepreneur</p>
-<h2 class="rv">Who is actually making your ads?</h2>
-<p class="t rv">Hi, I'm Abhishek. I'm a D2C founder first and an ad maker second. I built a D2C brand to 1M+ in sales and exited it, and I still run a brand on Meta every day. The ad you get free is the same kind I run in my own ad account.</p>
+<h2 class="rv">Who's making your ads? Abie and a world-class team.</h2>
+<p class="t rv">Hi, I'm Abie. I'm a D2C founder first and an ad maker second. I built a D2C brand to 1M+ in sales and exited it, and I still run a brand on Meta every day. The ad you get free is the same kind I run in my own ad account.</p>
 <ul class="fit">
 <li class="rv"><b>10x+ best ad ROAS</b> and 5x+ blended on our case study brand.</li>
 <li class="rv"><b>We make ads for Just Russel</b>, a ₹100 Cr+ e-commerce brand whose founders made Forbes 30 Under 30 Europe.</li>
@@ -67,7 +70,7 @@
 <li class="rv"><b>5K+ leads in about 50 days</b> for BreedLeader.</li>
 </ul>
 <p class="t rv">I know what it costs to pay for creative that doesn't work. So the first one is on me, and you decide with your own numbers.</p>
-<p class="sig rv">Abhishek<small>Founder, MAGNOR</small></p>
+<p class="sig rv">Abie<small>Founder, MAGNOR</small></p>
 </div>
 </div>
 <!-- RECEIPTS: add Ads Manager / client message / press screenshots here in a .receipts block -->
@@ -78,8 +81,9 @@
 <p class="q rv">30-second form</p>
 <h2 class="rv">Get your free animated ad</h2>
 <p class="t rv">Name, phone, email, website and monthly ad budget. That is all we need.</p>
-<div class="qcard rv" id="quizCard" style="min-height:420px">
-<iframe id="tallyQuiz" data-tally-src="https://tally.so/embed/GezNae?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&source=free-ad" loading="lazy" width="100%" height="420" frameborder="0" marginheight="0" marginwidth="0" title="Free animated ad form" style="border:0;display:block;width:100%"></iframe>
+<div class="qcard rv" id="quizCard" style="min-height:420px;position:relative">
+<div class="qskel" id="qskel" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="b"></i></div>
+<iframe id="tallyQuiz" data-tally-src="https://tally.so/embed/GezNae?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&source=free-ad" width="100%" height="420" frameborder="0" marginheight="0" marginwidth="0" title="Free animated ad form" style="border:0;display:block;width:100%"></iframe>
 <p class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>No spam. We message you once, about your ad. Form not loading? <a id="quizLink" href="https://tally.so/r/GezNae?source=free-ad" target="_blank" rel="noopener">Open it here</a>.</p>
 </div>
 </div>
@@ -170,6 +174,8 @@
   var q=new URLSearchParams(location.search), extra="";
   ["utm_source","utm_medium","utm_campaign","utm_content"].forEach(function(k){var v=q.get(k); if(v) extra+="&"+k+"="+encodeURIComponent(v.slice(0,80));});
   if(extra){ f.setAttribute("data-tally-src", f.getAttribute("data-tally-src")+extra); l.href+=extra; }
+  function done(){ var k=document.getElementById("qskel"); if(k) k.style.display="none"; }
+  f.addEventListener("load", function(){ setTimeout(done, 250); });
   function load(){ if(window.Tally){ Tally.loadEmbeds(); } else { f.src=f.getAttribute("data-tally-src"); } }
   var s=document.createElement("script"); s.src="https://tally.so/widgets/embed.js"; s.onload=load; s.onerror=load; document.body.appendChild(s);
 })();
