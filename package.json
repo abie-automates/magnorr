@@ -1,5 +1,6 @@
 {
   "name": "magnor-offers",
   "private": true,
-  "engines": { "node": "22.x" }
+  "engines": { "node": "22.x" },
+  "scripts": { "build": "node scripts/fetch-logos.js" }
 }
