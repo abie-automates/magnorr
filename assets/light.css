@@ -91,13 +91,13 @@ body.light .btn,body.light .stick a{letter-spacing:.03em}
 .cost b{color:var(--tx)}
 .cost ul{list-style:none;margin-top:10px;display:grid;gap:8px}
 .cost li{display:flex;justify-content:space-between;gap:16px;border-top:1px dashed var(--line);padding-top:8px}
-.proof{display:flex;justify-content:center;align-items:flex-start;gap:14px 34px;flex-wrap:wrap;margin-top:26px}
-.proof .lbl{flex-basis:100%;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
-.proof a{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:var(--mu);opacity:.78;transition:opacity .25s,transform .25s}
-.proof a:hover{opacity:1;transform:translateY(-2px)}
-.proof .lg{height:30px;display:flex;align-items:center;font-weight:800;font-size:19px;letter-spacing:-.02em;color:#0A1730}
-.proof .lg img{height:100%;width:auto;filter:brightness(0);opacity:.86}
-.proof .lg.fini img{height:20px}
-.proof small{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;line-height:1.2}
-.proof .yc{display:inline-grid;place-items:center;width:14px;height:14px;border-radius:3px;background:#F26522;color:#fff;font-size:9.5px;font-weight:800}
-.proof .f30{font-weight:800;color:#0A1730;border-bottom:1.5px solid #E0B43C}
+.hproof{display:flex;justify-content:center;align-items:flex-start;gap:14px 34px;flex-wrap:wrap;margin-top:26px}
+.hproof .lbl{flex-basis:100%;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.hproof a{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:var(--mu);opacity:.78;transition:opacity .25s,transform .25s}
+.hproof a:hover{opacity:1;transform:translateY(-2px)}
+.hproof .lg{height:30px;display:flex;align-items:center;font-weight:800;font-size:19px;letter-spacing:-.02em;color:#0A1730}
+.hproof .lg img{height:100%;width:auto;filter:brightness(0);opacity:.86}
+.hproof .lg.fini img{height:20px}
+.hproof small{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;line-height:1.2}
+.hproof .yc{display:inline-grid;place-items:center;width:14px;height:14px;border-radius:3px;background:#F26522;color:#fff;font-size:9.5px;font-weight:800}
+.hproof .f30{font-weight:800;color:#0A1730;border-bottom:1.5px solid #E0B43C}
