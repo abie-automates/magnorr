@@ -134,3 +134,49 @@ video::-webkit-media-controls-start-playback-button,video::-webkit-media-control
  .byline{font-size:13px}
 }
 .tblue{color:#1747E5}
+
+/* ===== final polish pass ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,summary,button{-webkit-tap-highlight-color:transparent}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid rgba(23,71,229,.45);outline-offset:3px;border-radius:6px}
+.btn:focus-visible,.stick a:focus-visible{border-radius:999px}
+section[id]{scroll-margin-top:44px}
+body.light .btn:active,.stick a:active{transform:scale(.98)}
+.fine,.cred small,.stats span,.trust,footer{text-wrap:balance}
+body.light .cred small{color:var(--mu)}
+body.light .stats span{font-size:13.5px;line-height:1.45}
+body.light summary{align-items:flex-start}
+body.light summary::after{flex-shrink:0;line-height:1.15}
+body.light details p{max-width:60ch}
+body.light footer{line-height:1.6}
+.privacy{flex-wrap:wrap;text-align:center}
+.privacy a{color:var(--mu);font-weight:600}
+@media (hover:none){body.light .btn:hover{transform:none;background:var(--go);box-shadow:0 10px 26px rgba(14,159,79,.32),inset 0 -3px 0 rgba(0,0,0,.14)}}
+@media (max-width:1060px){.hero{overflow:hidden}}
+@media (max-width:700px){
+ body.light{font-size:17px}
+ body.light section{padding:64px 20px}
+ body.light .hero{padding:26px 18px 52px}
+ body.light .proof{padding:40px 20px 56px}
+ .free-tag{margin-top:20px}
+ body.light .kicker{margin-top:22px}
+ .cred{margin-top:20px}
+ .cred small{font-size:11px}
+ body.light .how{padding:0;margin-top:14px;gap:14px}
+ body.light .stats{gap:12px}
+ body.light .stats div{padding:22px 14px}
+ .byline{border-radius:20px;padding:10px 16px 10px 10px;margin-top:22px}
+ .privacy{display:block;line-height:1.5}
+ .privacy svg{display:inline-block;vertical-align:-2px;margin-right:5px}
+ .founder p.t{font-size:17px}
+ body.light ul.get li{padding:20px 0}
+ body.light ul.get li b{font-size:19px;line-height:1.3;margin-bottom:4px}
+ body.light summary{font-size:18px;padding:20px 0}
+ body.light .price .amt{font-size:68px}
+ .cost li{font-size:15px}
+}
+@media (max-width:360px){
+ .hero h1.long{font-size:25px}
+ .stick span{font-size:12px}.stick span b{font-size:15.5px}
+ .stick a{padding:12px 16px;font-size:12.5px}
+}
