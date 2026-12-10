@@ -91,20 +91,23 @@ body.light .btn,body.light .stick a{letter-spacing:.03em}
 .cost b{color:var(--tx)}
 .cost ul{list-style:none;margin-top:10px;display:grid;gap:8px}
 .cost li{display:flex;justify-content:space-between;gap:16px;border-top:1px dashed var(--line);padding-top:8px}
-/* hero credentials: logos with tiny proof under each */
-.cred{margin:26px auto 0;max-width:560px}
-.cred-k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-.cred-row{display:flex;justify-content:center;align-items:flex-start;gap:18px 30px;margin-top:14px}
-.cred-row a{flex:0 1 210px;display:flex;flex-direction:column;align-items:center;gap:9px;text-decoration:none;color:var(--mu)}
-.cred .lg{height:46px;display:flex;align-items:center;font-family:var(--head);font-weight:800;font-size:26px;letter-spacing:-.03em;color:#0A1730}
-.cred .lg img{height:100%;width:auto;filter:brightness(0) saturate(100%);opacity:.9}
-.cred .lg.fini img{height:30px}
-.cred small{font-size:11.5px;font-weight:600;line-height:1.45;color:var(--dim)}
-.cred small b{color:#0A1730;font-weight:800;background:linear-gradient(transparent 62%,#FFE45C 62%)}
-.cred .yc{display:inline-grid;place-items:center;width:14px;height:14px;margin-right:5px;border-radius:3px;background:#F26522;color:#fff;font-size:9.5px;font-weight:800;vertical-align:-2px}
-.cred-x{align-self:center;margin-top:-22px;font-style:normal;font-weight:800;font-size:18px;color:#C5CCD8}
+/* hero credentials: four brands, tiny proof under each */
+.cred{margin:28px auto 0;max-width:640px}
+.cred-k{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.cred-row{display:-webkit-box;display:flex;flex-wrap:wrap;justify-content:center;margin:14px -8px 0}
+.cred-row>*{-webkit-box-flex:0;flex:0 0 25%;box-sizing:border-box;padding:0 8px;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--mu)}
+.cred .lg{height:36px;display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:-.02em;color:#0A1730;-webkit-font-smoothing:antialiased}
+.cred .lg img{display:block;height:36px;width:auto;max-width:100%;-webkit-filter:brightness(0);filter:brightness(0);opacity:.88}
+.cred .lg.fini img{height:24px}
+.cred .lg.drdog img{height:22px;-webkit-filter:none;filter:none}
+.cred .lg.mpu img{width:34px;height:34px;border-radius:50%;-webkit-filter:none;filter:none;opacity:1;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 3px #E3E8F1}
+.cred .lg.mpu span{margin-left:7px;font-size:12.5px;line-height:1.05;text-align:left;font-weight:800}
+.cred small{display:block;margin-top:8px;font-size:11px;font-weight:600;line-height:1.4;color:var(--dim)}
+.cred small b{color:#0A1730;font-weight:800}
 .refnote{display:none}
-.hero .lede{margin-top:22px}
+.hero .lede{margin-top:24px}
+video::-webkit-media-controls-start-playback-button,video::-webkit-media-controls{display:none!important;-webkit-appearance:none}
+.phone video{background:#0A1730;pointer-events:none}
 @media (max-width:1060px){.refnote{display:block;margin-top:10px;font-size:11px;color:var(--dim)}}
 @media (max-width:700px){
  .hero{padding:34px 18px 56px}
@@ -112,15 +115,17 @@ body.light .btn,body.light .stick a{letter-spacing:.03em}
  .hero h1.long{font-size:27px}
  .hero h1.long em{margin-top:.3em}
  .free-tag{margin-top:26px;font-size:11px;padding:7px 13px}
- .cred{margin-top:20px}
+ .cred{margin-top:22px}
  .cred-k{font-size:10.5px}
- .cred-row{gap:10px 14px;margin-top:10px}
- .cred-row a{flex:1 1 0;gap:7px}
- .cred .lg{height:34px;font-size:21px}
- .cred .lg.fini img{height:22px}
- .cred small{font-size:10.5px}
- .cred-x{font-size:15px;margin-top:-26px}
- .hero .lede{font-size:16px;margin-top:18px}
+ .cred-row{margin-top:8px}
+ .cred-row>*{flex-basis:50%;margin-top:14px}
+ .cred .lg{height:30px}
+ .cred .lg img{height:30px}
+ .cred .lg.fini img{height:20px}
+ .cred .lg.drdog img{height:19px}
+ .cred .lg.mpu img{width:30px;height:30px}
+ .cred small{font-size:10.5px;margin-top:6px}
+ .hero .lede{font-size:16px;margin-top:20px}
  .hero .btn{margin-top:22px;width:100%;justify-content:center}
  .hero .fine{font-size:12px}
  .strip{margin-top:26px;gap:9px}
