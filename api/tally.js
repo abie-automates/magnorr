@@ -3,6 +3,7 @@
 // with read-write on Records and List entries). Without it the function answers 503 and Tally retries later.
 const ATTIO = "https://api.attio.com/v2";
 const FORM_ID = "GezNae";
+const CA_FORM_ID = "YjZ15d"; // Canada free ad (go.magnorpartners.com/ca), budgets in CAD
 
 async function attio(path, body) {
   const r = await fetch(ATTIO + path, {
@@ -34,17 +35,19 @@ module.exports = async (req, res) => {
   if (!process.env.ATTIO_API_KEY) return res.status(503).json({ ok: false, error: "ATTIO_API_KEY is not set" });
   const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body || {};
   const data = body.data || {};
-  if (body.eventType !== "FORM_RESPONSE" || data.formId !== FORM_ID) return res.status(400).json({ ok: false, error: "unexpected payload" });
+  if (body.eventType !== "FORM_RESPONSE" || (data.formId !== FORM_ID && data.formId !== CA_FORM_ID)) return res.status(400).json({ ok: false, error: "unexpected payload" });
 
   const fields = data.fields || [];
   const name = answer(fields, "Name");
   const website = answer(fields, "Website");
-  const phone = answer(fields, "Phone (WhatsApp)");
+  const isCA = data.formId === CA_FORM_ID;
+  const phone = answer(fields, "Phone (WhatsApp)") || answer(fields, "Phone");
   const email = answer(fields, "Email");
-  const budget = answer(fields, "Monthly ad budget");
+  const rawBudget = answer(fields, "Monthly ad budget") || answer(fields, "Monthly ad budget (CAD)");
+  const budget = isCA && rawBudget ? "CAD " + rawBudget.replace(/^Under/, "under") : rawBudget;
   const source = answer(fields, "source");
   const domain = domainOf(website);
-  const qualified = budget && budget !== "Under ₹1 lakh";
+  const qualified = budget && budget !== "Under ₹1 lakh" && budget !== "CAD under $5,000";
   const errors = [];
   let companyId = null;
 
@@ -67,7 +70,7 @@ module.exports = async (req, res) => {
     try {
       const entry = {
         lead_stage: qualified ? "Qualified" : "New",
-        lead_source: source === "regional-free-ad" ? "Regional free ad" : "Free ad quiz",
+        lead_source: isCA ? "Canada free ad" : source === "regional-free-ad" ? "Regional free ad" : "Free ad quiz",
         contact_name: name,
         contact_email: email,
         utm_source: answer(fields, "utm_source"),
